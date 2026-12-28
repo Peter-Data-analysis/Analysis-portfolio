@@ -1,0 +1,21 @@
+'''
+#Dane surowe
+data/raw/*
+!data/raw/.gitkeep
+#Dane przetworzone
+data/processed/*
+# Środowiska
+venv/
+.venv/
+env/
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Systemowe
+.DS_Store
+Thumbs.db
+#Edytory
+.vscode/
+.idea/
+'''
